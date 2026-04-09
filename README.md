@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SavoryBites Restaurant UI
+
+A responsive restaurant landing page built with Next.js 16 and Tailwind CSS.
+
+## Features
+
+- Responsive component-based UI for mobile, tablet, and desktop
+- Reusable menu cards and category filters
+- Routing to a contact page
+- Clean Tailwind CSS styling
+- Optimized Next.js app router structure
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies and start the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- TypeScript
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+- `app/` — Main App Router pages and layout
+- `components/` — Reusable React components
+- `app/globals.css` — Global styles and Tailwind import
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Notes
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- The contact page is available at `/contact`
+- Use the navigation links to jump to the hero, about, and menu sections
+- The project successfully builds with `npm run build`
+- For deployment, connect this repository to Vercel and deploy from the `main` branch
 
-## Deploy on Vercel
+## Assumptions and Improvements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- The UI uses Tailwind CSS for layout and styling with a focus on responsive behavior across mobile, tablet, and desktop.
+- Menu cards use remote images from Unsplash and are optimized via Next.js Image handling.
+- Basic state is included in the menu section for category filtering and cart item count.
+- A clean component architecture is used with reusable layout and UI pieces.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment
+
+To deploy, use Vercel or another Next.js-friendly hosting provider. The app is ready for static prerendering and server-side delivery.
+
+- Connect your GitHub repository to Vercel.
+- Ensure `npm install` and `npm run build` complete successfully.
+- Publish the `main` branch.
